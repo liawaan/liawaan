@@ -1,10 +1,5 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Rafdi%20Muliawan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Full-Stack%20%26%20Mobile%20Developer&descSize=18&descAlignY=58" width="100%" alt="header" />
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Web+%26+Mobile+Developer+%F0%9F%9A%80;Informatics+Student+%40+Universitas+Esa+Unggul+%F0%9F%8E%93;Project+Lead+%E2%80%94+ASAH+2026+(Dicoding+%26+GoTo)+%F0%9F%8F%86;Building+AI-powered+apps+with+Gemini+%E2%9C%A8;Open+for+Internship+%E2%80%94+Feb+2027+%F0%9F%A4%9D" alt="Typing SVG" />
-</a>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=160&section=header&text=Rafdi%20Muliawan&fontSize=42&fontColor=ffffff&fontAlignY=38" width="100%" alt="header" />
 
 <br/>
 
@@ -108,17 +103,6 @@ Klasifikasi profil pemain kompetitif vs. kasual dengan *Jaccard Similarity*, *KN
 <img src="https://streak-stats.demolab.com/?user=liawaan&theme=transparent&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B&background=00000000&border=00000000" alt="Streak" />
 
 <br/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=liawaan&show_icons=true&include_all_commits=true&title_color=0EA5E9&icon_color=38BDF8&text_color=94A3B8&bg_color=00000000&hide_border=true" alt="Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liawaan&layout=compact&langs_count=6&title_color=0EA5E9&text_color=94A3B8&bg_color=00000000&hide_border=true" alt="Top Langs" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=liawaan&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity Graph" />
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/liawaan/liawaan/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
 
 </div>
 
