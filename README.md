@@ -1,74 +1,139 @@
-# Rafdi Muliawan
-**AI Full-Stack & Mobile Developer** — Bekasi, Indonesia
+<div align="center">
 
-<p align="left">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=0EA5E9&vCenter=true&width=580&lines=Full-Stack+Web+%26+Mobile+Developer;Informatics+Student+%40+Universitas+Esa+Unggul;Project+Lead+%E2%80%94+ASAH+2026+(Dicoding+%26+GoTo)" alt="Typing SVG" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0EA5E9,100:6366F1&height=220&section=header&text=Rafdi%20Muliawan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Full-Stack%20%26%20Mobile%20Developer&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-Mahasiswa Teknik Informatika (Semester 5) di **Universitas Esa Unggul** yang sehari-hari membangun aplikasi web *full-stack*, aplikasi *mobile*, dan sistem berbasis AI. Saat ini memimpin pengembangan platform digitalisasi UMKM untuk **Afitria Socks** di program *ASAH 2026 (Dicoding & GoTo)*, merancang aplikasi dompet digital lintas platform **FinPay**, serta mengelola portal web internal HR **Spin The Radio FM**.
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=640&height=40&lines=Full-Stack+Web+%26+Mobile+Developer+%F0%9F%9A%80;Informatics+Student+%40+Universitas+Esa+Unggul+%F0%9F%8E%93;Project+Lead+%E2%80%94+ASAH+2026+(Dicoding+%26+GoTo)+%F0%9F%8F%86;Building+AI-powered+apps+with+Gemini+%E2%9C%A8;Open+for+Internship+%E2%80%94+Feb+2027+%F0%9F%A4%9D" alt="Typing SVG" />
+</a>
 
-Di luar layar kode, aktif sebagai **Duta Kampus 2026**, bermain gitar akustik, dan sesekali mengulik data analisis pemain *Mobile Legends*.
+<br/>
 
----
+<img src="https://komarev.com/ghpvc/?username=liawaan&label=Profile%20Views&color=0ea5e9&style=for-the-badge" alt="views" />
+<img src="https://img.shields.io/badge/Location-Bekasi%2C%20Indonesia-6366F1?style=for-the-badge&logo=googlemaps&logoColor=white" alt="location" />
+<img src="https://img.shields.io/badge/Status-Open%20to%20Internship-22C55E?style=for-the-badge" alt="status" />
 
-### Proyek Pilihan
-
-| Proyek | Fokus & Implementasi | Stack |
-| :--- | :--- | :--- |
-| **[Afitria Socks — Web & AI](https://github.com/liawaan)** | Platform informasi produk mandiri dan klasifikasi *leads* pembeli partai besar untuk digitalisasi UMKM (*Capstone ASAH 2026*). | `React` `TypeScript` `Tailwind` `Express` `Gemini API` |
-| **[FinPay — Digital Wallet](https://github.com/liawaan)** | Aplikasi dompet digital lintas platform (Mobile & Web) dengan pembayaran QRIS EMVCo, *top-up* Midtrans, verifikasi KYC NIK, *e-Statement* PDF, dan *dashboard* admin. | `Flutter` `Dart 3` `Firestore` `Midtrans API` |
-| **[Spin The Radio FM Portal](https://github.com/liawaan)** | Portal web *profiling* UKM dan manajemen anggota internal divisi HR dengan ekspor Excel terfilter serta sinkronisasi otomatis ke Google Sheets. | `Full-Stack Web` `Google Sheets API` |
+</div>
 
 ---
 
-### Tech Stack
+## 👋 Tentang Saya
 
-**Frontend & Mobile**  
-![React](https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8)
-![TypeScript](https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)
-![Flutter](https://img.shields.io/badge/Flutter-0F172A?style=flat-square&logo=flutter&logoColor=38BDF8)
-![Dart](https://img.shields.io/badge/Dart-0F172A?style=flat-square&logo=dart&logoColor=38BDF8)
+Mahasiswa **Teknik Informatika (Semester 5)** di **Universitas Esa Unggul** yang sehari-hari membangun aplikasi web *full-stack*, aplikasi *mobile*, dan sistem berbasis AI.
 
-**Backend, Database & AI**  
-![Node.js](https://img.shields.io/badge/Node.js-0F172A?style=flat-square&logo=nodedotjs&logoColor=38BDF8)
-![Express.js](https://img.shields.io/badge/Express.js-0F172A?style=flat-square&logo=express&logoColor=38BDF8)
-![Laravel](https://img.shields.io/badge/Laravel-0F172A?style=flat-square&logo=laravel&logoColor=38BDF8)
-![PHP](https://img.shields.io/badge/PHP-0F172A?style=flat-square&logo=php&logoColor=38BDF8)
-![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=38BDF8)
-![MySQL](https://img.shields.io/badge/MySQL-0F172A?style=flat-square&logo=mysql&logoColor=38BDF8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8)
-![Firebase](https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=38BDF8)
-![Gemini API](https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=38BDF8)
-
-**Tools & Infrastructure**  
-![Git](https://img.shields.io/badge/Git-0F172A?style=flat-square&logo=git&logoColor=38BDF8)
-![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8)
-![Railway](https://img.shields.io/badge/Railway-0F172A?style=flat-square&logo=railway&logoColor=38BDF8)
-![Linux](https://img.shields.io/badge/Linux_%2F_WSL-0F172A?style=flat-square&logo=linux&logoColor=38BDF8)
-![Postman](https://img.shields.io/badge/Postman-0F172A?style=flat-square&logo=postman&logoColor=38BDF8)
+- 🏆 Memimpin platform digitalisasi UMKM **Afitria Socks** di *ASAH 2026 (Dicoding & GoTo)*
+- 💳 Merancang dompet digital lintas platform **FinPay**
+- 📻 Mengelola portal web internal HR **Spin The Radio FM**
+- 🎓 Aktif sebagai **Duta Kampus 2026**
+- 🎸 Bermain gitar akustik dan mengulik data pemain *Mobile Legends*
 
 ---
 
-### Aktivitas GitHub
+## 🚀 Proyek Pilihan
 
-<p align="left">
-  <img src="https://streak-stats.demolab.com/?user=liawaan&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=64748B&currStreakNum=0EA5E9&sideNums=0EA5E9&dates=64748B&background=00000000&border=00000000" alt="GitHub Streak" />
-</p>
+<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=liawaan&show_icons=true&include_all_commits=true&title_color=0EA5E9&icon_color=38BDF8&text_color=64748B&bg_color=00000000&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liawaan&layout=compact&langs_count=6&title_color=0EA5E9&text_color=64748B&bg_color=00000000&hide_border=true" alt="Top Languages" />
-</p>
+### 🧦 Afitria Socks — Web & AI
+Platform informasi produk mandiri dan klasifikasi *leads* pembeli partai besar untuk digitalisasi UMKM (*Capstone ASAH 2026*).
+
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,express&theme=dark" alt="stack" /><br/>
+<img src="https://img.shields.io/badge/Gemini_API-0F172A?style=flat-square&logo=googlegemini&logoColor=38BDF8" alt="gemini" />
+
+[🔗 Lihat Repo](https://github.com/liawaan)
+
+</td>
+<td width="50%" valign="top">
+
+### 💳 FinPay — Digital Wallet
+Dompet digital Mobile & Web dengan QRIS EMVCo, *top-up* Midtrans, verifikasi KYC NIK, *e-Statement* PDF, dan *dashboard* admin.
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,firebase&theme=dark" alt="stack" /><br/>
+<img src="https://img.shields.io/badge/Midtrans_API-0F172A?style=flat-square&logoColor=38BDF8" alt="midtrans" />
+
+[🔗 Lihat Repo](https://github.com/liawaan)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📻 Spin The Radio FM Portal
+Portal *profiling* UKM dan manajemen anggota divisi HR dengan ekspor Excel terfilter serta sinkronisasi otomatis ke Google Sheets.
+
+<img src="https://skillicons.dev/icons?i=nodejs,react,postgres&theme=dark" alt="stack" /><br/>
+<img src="https://img.shields.io/badge/Google_Sheets_API-0F172A?style=flat-square&logo=googlesheets&logoColor=38BDF8" alt="sheets" />
+
+[🔗 Lihat Repo](https://github.com/liawaan)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎮 MLBB Player Analytics
+Klasifikasi profil pemain kompetitif vs. kasual dengan *Jaccard Similarity*, *KNN*, dan *K-Means Clustering*.
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,pandas&theme=dark" alt="stack" />
+
+[🔗 Lihat Repo](https://github.com/liawaan)
+
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
-### Kontak
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Frontend & Mobile**<br/>
+<img src="https://skillicons.dev/icons?i=react,ts,tailwind,flutter,dart&theme=dark" alt="frontend" />
+
+**Backend & Database**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,laravel,php,python,mysql,postgres,firebase&theme=dark" alt="backend" />
+
+**Tools & Infrastructure**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,linux,postman,vscode&theme=dark" alt="tools" />
+
+</div>
+
+---
+
+## 📊 Aktivitas GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=liawaan&theme=transparent&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=94A3B8&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B&background=00000000&border=00000000" alt="Streak" />
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=liawaan&show_icons=true&include_all_commits=true&title_color=0EA5E9&icon_color=38BDF8&text_color=94A3B8&bg_color=00000000&hide_border=true" alt="Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liawaan&layout=compact&langs_count=6&title_color=0EA5E9&text_color=94A3B8&bg_color=00000000&hide_border=true" alt="Top Langs" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=liawaan&bg_color=0D1117&color=38BDF8&line=0EA5E9&point=FFFFFF&area=true&area_color=0EA5E9&hide_border=true&custom_title=Contribution%20Graph" width="100%" alt="Activity Graph" />
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/liawaan/liawaan/output/github-snake-dark.svg" alt="Snake animation" width="100%" />
+
+</div>
+
+---
+
+## 🤝 Kontak
+
+<div align="center">
 
 Terbuka untuk diskusi proyek teknis maupun peluang magang *Software / AI Full-Stack Engineering*.
 
-[![GitHub](https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=38BDF8)](https://github.com/liawaan)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=38BDF8)](https://www.linkedin.com/in/rafdi-muliawan/)
-[![Email](https://img.shields.io/badge/rafdimuliawaan%40gmail.com-0F172A?style=flat-square&logo=gmail&logoColor=38BDF8)](mailto:rafdimuliawaan@gmail.com)
+<a href="https://github.com/liawaan"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/rafdi-muliawan/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+<a href="mailto:rafdimuliawaan@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0EA5E9&height=120&section=footer" width="100%" alt="footer" />
+
+</div>
