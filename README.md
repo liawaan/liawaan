@@ -1,10 +1,9 @@
-<div align="left">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=115&section=header&text=Rafdi%20Muliawan&fontSize=42&fontColor=0EA5E9&fontAlign=0&fontAlignY=42&desc=AI%20Full-Stack%20%26%20Mobile%20Developer%20%E2%80%94%20Bekasi%2C%20ID&descAlign=0&descAlignY=76&descSize=15" width="100%" />
-</div>
+# Rafdi Muliawan
+**AI Full-Stack & Mobile Developer** — Bekasi, Indonesia
 
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=38BDF8&vCenter=true&width=620&lines=Full-Stack+Web+%26+Mobile+Developer;Informatics+Student+%40+Universitas+Esa+Unggul;Project+Lead+%E2%80%94+ASAH+2026+(Dicoding+%26+GoTo)" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=3000&pause=1000&color=0EA5E9&vCenter=true&width=580&lines=Full-Stack+Web+%26+Mobile+Developer;Informatics+Student+%40+Universitas+Esa+Unggul;Project+Lead+%E2%80%94+ASAH+2026+(Dicoding+%26+GoTo)" alt="Typing SVG" />
   </a>
 </p>
 
@@ -55,14 +54,14 @@ Di luar layar kode, aktif sebagai **Duta Kampus 2026**, bermain gitar akustik, d
 
 ### Aktivitas GitHub
 
-<div align="left">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=liawaan&show_icons=true&include_all_commits=true&count_private=true&title_color=0EA5E9&icon_color=38BDF8&text_color=64748B&bg_color=00000000&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liawaan&layout=compact&langs_count=6&title_color=0EA5E9&text_color=64748B&bg_color=00000000&hide_border=true" />
-</div>
+<p align="left">
+  <img src="https://streak-stats.demolab.com/?user=liawaan&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=64748B&currStreakNum=0EA5E9&sideNums=0EA5E9&dates=64748B&background=00000000&border=00000000" alt="GitHub Streak" />
+</p>
 
-<div align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=liawaan&ring=0EA5E9&fire=38BDF8&currStreakLabel=0EA5E9&sideLabels=64748B&currStreakNum=0EA5E9&sideNums=0EA5E9&dates=64748B&background=00000000&border=00000000" alt="GitHub Streak" />
-</div>
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=liawaan&show_icons=true&include_all_commits=true&title_color=0EA5E9&icon_color=38BDF8&text_color=64748B&bg_color=00000000&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=liawaan&layout=compact&langs_count=6&title_color=0EA5E9&text_color=64748B&bg_color=00000000&hide_border=true" alt="Top Languages" />
+</p>
 
 ---
 
